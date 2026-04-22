@@ -1,0 +1,43 @@
+{
+  "metadata": {
+    "description": "AI Agent Governance Toolkit \u2014 Policy enforcement, zero-trust identity, execution sandboxing, and reliability engineering for autonomous AI agents. Covers 10/10 OWASP Agentic Top 10.",
+    "nameWithOwner": "microsoft/agent-governance-toolkit",
+    "stargazerCount": 1171,
+    "updatedAt": "2026-04-22T20:23:54Z",
+    "url": "https://github.com/microsoft/agent-governance-toolkit"
+  },
+  "issues": [
+    {
+      "number": 1314,
+      "title": "Interoperability: mapping AGT runtime evidence to an external operation-accountability profile",
+      "url": "https://github.com/microsoft/agent-governance-toolkit/issues/1314"
+    },
+    {
+      "number": 1274,
+      "title": "Proposal: expose TrustProvider scores as first-class agent trust attributes for downstream consumers",
+      "url": "https://github.com/microsoft/agent-governance-toolkit/issues/1274"
+    },
+    {
+      "number": 1234,
+      "title": "Cross-org agent identity federation via external JWKS",
+      "url": "https://github.com/microsoft/agent-governance-toolkit/issues/1234"
+    }
+  ],
+  "pull_requests": [
+    {
+      "number": 1321,
+      "title": "refactor: move rust workspace to top level",
+      "url": "https://github.com/microsoft/agent-governance-toolkit/pull/1321"
+    },
+    {
+      "number": 1320,
+      "title": "refactor: migrate TypeScript SDK to agent-governance-typescript",
+      "url": "https://github.com/microsoft/agent-governance-toolkit/pull/1320"
+    },
+    {
+      "number": 1307,
+      "title": "docs: clarify language package terminology",
+      "url": "https://github.com/microsoft/agent-governance-toolkit/pull/1307"
+    }
+  ]
+}

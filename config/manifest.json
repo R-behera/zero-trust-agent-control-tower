@@ -1,0 +1,70 @@
+{
+  "slug": "zero-trust-agent-control-tower",
+  "title": "Zero-Trust Agent Control Tower",
+  "industry": "ai security",
+  "problem": "Security teams need a control tower for policy enforcement, identity, and reliability across autonomous agent deployments.",
+  "audience": "ai security",
+  "upstream": "microsoft/agent-governance-toolkit",
+  "upstream_url": "https://github.com/microsoft/agent-governance-toolkit",
+  "upstream_description": "AI Agent Governance Toolkit \u2014 Policy enforcement, zero-trust identity, execution sandboxing, and reliability engineering for autonomous AI agents. Covers 10/10 OWASP Agentic Top 10.",
+  "upstream_stars": 1171,
+  "upstream_updated_at": "2026-04-22T20:23:54Z",
+  "theme": {
+    "bg": "#0c0812",
+    "surface": "#171022",
+    "ink": "#f5f0ff",
+    "muted": "#a99bc2",
+    "accent": "#c38fff",
+    "accent2": "#6cf0ff"
+  },
+  "scene": "depth-columns",
+  "kpis": [
+    {
+      "label": "Upstream maturity",
+      "value": "1171",
+      "note": "GitHub stars on the source project"
+    },
+    {
+      "label": "Open issue signals",
+      "value": "3",
+      "note": "Sampled open issues informing this derivative"
+    },
+    {
+      "label": "Open PR signals",
+      "value": "3",
+      "note": "Sampled pull requests informing likely improvements"
+    }
+  ],
+  "signals": [
+    {
+      "name": "Operator fit",
+      "status": "strong",
+      "detail": "Security teams need a control tower for policy enforcement, identity, and reliability across autonomous agent deployments."
+    },
+    {
+      "name": "Source maturity",
+      "status": "strong",
+      "detail": "AI Agent Governance Toolkit \u2014 Policy enforcement, zero-trust identity, execution sandboxing, and reliability engineering for autonomous AI agents. Covers 10/10 OWASP Agentic Top 10."
+    },
+    {
+      "name": "Delivery posture",
+      "status": "ready",
+      "detail": "FastAPI app, Docker, CI, and GitHub Pages landing page generated"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Source review",
+      "body": "This repo is based on a live upstream with current issue and pull request activity, not a stale example."
+    },
+    {
+      "title": "Meaningful workflow",
+      "body": "The interface is framed around a real operator and decision point rather than a generic model demo."
+    },
+    {
+      "title": "Production path",
+      "body": "Containerization, CI, smoke tests, and GitHub Pages support are included from the start."
+    }
+  ],
+  "pages_url": "https://r-behera.github.io/zero-trust-agent-control-tower/"
+}
